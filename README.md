@@ -1,6 +1,8 @@
-# [Garden Monitor](https://docs.google.com/presentation/d/1k13qUlckjoLhxCMpTapTbRajMCnGMuAGPCjm5-CnogU/edit?usp=sharing)
+# Garden Monitor
 
 Garden Monitor is a tool designed to help gardeners of all experience levels care for and cultivate plants.
+
+[Presentation Slide Deck](https://docs.google.com/presentation/d/1k13qUlckjoLhxCMpTapTbRajMCnGMuAGPCjm5-CnogU/edit?usp=sharing)
 
 ## Run the Project
 
